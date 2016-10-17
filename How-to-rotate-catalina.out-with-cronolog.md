@@ -1,1 +1,0 @@
-# How to rotate catalina.out with cronolog
